@@ -1,1 +1,0 @@
-¡Bienvenido a la wiki de Audiowho! Actualmente estamos trabajando en ella.
