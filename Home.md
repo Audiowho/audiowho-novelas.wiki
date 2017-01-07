@@ -1,5 +1,3 @@
-# Audiowho
-
 <p align="center">
   <img src="http://www.audiowho.com/wp-content/uploads/2013/07/cabecera3.png"/>
 </p>
