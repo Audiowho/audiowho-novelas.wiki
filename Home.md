@@ -26,7 +26,3 @@ posibilidades:
 - Por correo a [audiowho@audiowho.com](mailto://audiowho@audiowho.com).
 
 Responderemos lo antes posible.
-
-## Cómo colaborar con nosotros
-
-Puedes rellenar el [formulario de contacto](http://goo.gl/forms/YIw7yvfDCM).
