@@ -1,14 +1,14 @@
-# Formato
+## Formato
 
 El formato (fuentes, espaciados, negritas, etc.) se añade en la etapa final. Durante la traducción no debe cambiarse nada ya que **provoca que el sistema que monta las novelas falle**. Lo mejor para asegurarse es seleccionar todo el texto y usar la opcion **Borrar formato**:
 
 ![](https://trello-attachments.s3.amazonaws.com/5308c522532d129c455c401a/5308c522532d129c455c404c/cb58bbb79606d98f9f014455f83e9eb5/Captura_de_pantalla_de_2017-05-01_18-02-45.png)
 
-# Párrafos
+## Párrafos
 
 La estructura de la novela en cuanto a los párrafos debe mantenerse igual, es decir, no introducir lineas en blanco donde no las haya en el documento original .
 
-# Diálogos
+## Diálogos
 
 Este es el tema más importante quizá en cuanto a una traducción así que voy explicarlo lo más claro que pueda.
 
