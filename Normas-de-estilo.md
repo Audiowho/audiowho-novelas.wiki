@@ -22,6 +22,7 @@ Una vez dicho esto, lo mejor es que vayamos con los ejemplos. Aquí un ejemplo d
 
 
 > —Imagínate una organización ultraclandestina perfecta, dispuesta a liquidar  esta nueva forma de barbarie y de opresión que llaman democracia.
+
 > —Me parece excesivo —respondí para no parecer muy impresionado—. Como ya te dije, yo me conformaría por ahora con liquidar a algunos sujetos antipáticos.
 
 Debes fijarte en los siguiente:
