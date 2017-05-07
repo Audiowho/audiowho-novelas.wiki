@@ -14,7 +14,7 @@ Normalmente se separan las novelas en capítulos y se suben a Google Drive, dond
 
 Puedes usar el programa que quieras siempre y cuando al final pases toda la traducción al documento en Google Drive que está adjunto en la tarjeta correspondiente al fragmento. 
 
-**:warning: Si copias y pegas asegúrate de que cumples las https://trello.com/c/agQGfNSS/5-normas-de-estilo.**
+**:warning: Si copias y pegas asegúrate de que cumples las https://github.com/Audiowho/audiowho-novelas/wiki/Normas-de-estilo
 
 ## ¿Qué tengo que hacer para empezar a traducir un fragmento? 
 
