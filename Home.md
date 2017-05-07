@@ -15,10 +15,7 @@ responsables del uso del material que compartimos en esta web.
 Para contactar con nosotros si sigues con alguna duda tienes las siguientes
 posibilidades:
 
-- A través del Foro de Doctor Who en Español en el subforo Novelas/Cómics.
-- A través de nuestra [página de Facebook](https://www.facebook.com/pages/AudioWho/241987289157018).
+- **Entrando en nuestra [comunidad en Slack](audiowho.slack.com).**
 - A través de nuestra cuenta [@audiowho](https://twitter.com/AudioWho) de Twitter.
-- A través de nuestra [página de Google+](https://plus.google.com/+Audiowho/).
+- A través de nuestra [página de Facebook](https://www.facebook.com/pages/AudioWho/241987289157018).
 - Por correo a [audiowho@audiowho.com](mailto://audiowho@audiowho.com).
-
-Responderemos lo antes posible.
