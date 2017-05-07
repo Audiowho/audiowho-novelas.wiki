@@ -1,5 +1,4 @@
-# Información general
+### Información general
 
-# Guías
-
+### Guías
 - [Colaboraciones](https://github.com/Audiowho/audiowho-novelas/wiki/Colaboraciones)
