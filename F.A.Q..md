@@ -1,5 +1,3 @@
-# F.A.Q.
-
 ## ¿Qué es Trello? ¿Para qué sirve?
 
 Es una aplicación web para ayudarnos a organizar las traducciones. **No sirve** para traducir, es decir, no es un procesador de texto.
