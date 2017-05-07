@@ -2,8 +2,7 @@
 
 Somos un grupo abierto de personas interesadas en las traducciones de cualquier
 material de Doctor Who, pero sobre todo nos centramos en el Universo Expandido
-de Doctor Who y sus spin-offs. Cualquiera puede unirse al grupo y colaborar de
-muchas formas. Tenemos un [grupo en Trello](http://trello.com/audiowho).
+de Doctor Who y sus spin-offs.
 
 ## ¿Qué hacemos?
 
@@ -19,3 +18,7 @@ posibilidades:
 - A través de nuestra cuenta [@audiowho](https://twitter.com/AudioWho) de Twitter.
 - A través de nuestra [página de Facebook](https://www.facebook.com/pages/AudioWho/241987289157018).
 - Por correo a [audiowho@audiowho.com](mailto://audiowho@audiowho.com).
+
+## Colabora con nosotros
+
+Si quieres colaborar con nosotros puedes entrar en nuestra [comunidad en Slack](audiowho.slack.com) donde nos organizamos para realizar las traducciones y hablar de cualquier cosa relacionada con AudioWho y Doctor Who.
