@@ -21,4 +21,4 @@ posibilidades:
 
 ## Colabora con nosotros
 
-Si quieres colaborar con nosotros puedes entrar en nuestra [comunidad en Slack](audiowho.slack.com) donde nos organizamos para realizar las traducciones y hablar de cualquier cosa relacionada con AudioWho y Doctor Who.
+Si quieres colaborar con nosotros puedes entrar en nuestra [comunidad en Slack](http://audiowho.slack.com) donde nos organizamos para realizar las traducciones y hablar de cualquier cosa relacionada con AudioWho y Doctor Who. Si no tienes un usuario, puedes pedir una invitación en http://comunidad.audiowho.com
