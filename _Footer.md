@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="25%" src="https://raw.githubusercontent.com/Bigomby/audiowho-novelas/master/include/images/sello.png"/>
+  <img width="100%" src="https://camo.githubusercontent.com/75b3cd7d3ee3d5010cb10451b3501691017c8efe/687474703a2f2f7777772e617564696f77686f2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30372f6361626563657261332e706e67"/>
 </p>
