@@ -14,7 +14,7 @@ responsables del uso del material que compartimos en esta web.
 Para contactar con nosotros si sigues con alguna duda tienes las siguientes
 posibilidades:
 
-- **Entrando en nuestra [comunidad en Slack](audiowho.slack.com).**
+- **Entrando en nuestra [comunidad en Slack](http://audiowho.slack.com).**
 - A través de nuestra cuenta [@audiowho](https://twitter.com/AudioWho) de Twitter.
 - A través de nuestra [página de Facebook](https://www.facebook.com/pages/AudioWho/241987289157018).
 - Por correo a [audiowho@audiowho.com](mailto://audiowho@audiowho.com).
